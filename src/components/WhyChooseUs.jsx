@@ -52,7 +52,7 @@ const WhyChooseUs = () => {
               className="group relative p-8 rounded-[2rem] border border-gray-100 bg-white transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 animate-fade-in-up"
               style={{ animationDelay: `${i * 150}ms` }}
             >
-              {/* Card Background Decoration */}
+              
               <div className={`absolute top-0 right-0 w-24 h-24 rounded-bl-[3rem] opacity-0 group-hover:opacity-10 transition-opacity duration-500 ${f.bgColor}`}></div>
               
               <div className="relative z-10">
@@ -69,7 +69,7 @@ const WhyChooseUs = () => {
                 </p>
               </div>
 
-              {/* Bottom Accent Bar */}
+            
               <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-1 bg-emerald-600 transition-all duration-500 group-hover:w-1/2 rounded-t-full"></div>
             </div>
           ))}

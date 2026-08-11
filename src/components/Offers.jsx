@@ -4,14 +4,14 @@ const Offers = () => {
   return (
     <section id="offers" className="py-12 md:py-24 px-4 overflow-hidden">
       <div className="max-w-7xl mx-auto group relative">
-        {/* Main Banner Container */}
+        
         <div className="bg-gradient-to-br from-emerald-600 to-emerald-800 rounded-[2rem] md:rounded-[3rem] p-8 md:p-20 flex flex-col md:flex-row items-center justify-between text-white relative overflow-hidden shadow-2xl">
           
-          {/* Decorative Animated Background Elements */}
+      
           <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-20 -mt-20 blur-3xl animate-pulse"></div>
           <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-400/20 rounded-full -ml-32 -mb-32 blur-3xl"></div>
           
-          {/* Text Content */}
+        
           <div className="z-10 text-center md:text-left md:w-3/5 space-y-6">
             <div className="inline-flex items-center space-x-2 bg-amber-400 text-emerald-900 px-4 py-2 rounded-full shadow-lg animate-bounce">
               <span className="font-black text-lg">30% OFF</span>
@@ -37,19 +37,19 @@ const Offers = () => {
             </div>
           </div>
 
-          {/* Visual Element / Image */}
+        
           <div className="mt-12 md:mt-0 z-10 relative md:w-2/5 flex justify-center">
-            {/* Background Glow for Image */}
+           
             <div className="absolute inset-0 bg-white/20 rounded-full blur-3xl scale-125"></div>
             
             <div className="relative animate-float transition-transform duration-700 group-hover:scale-105">
               <img 
-                src="https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?auto=format&fit=crop&q=80&w=600" 
+                src="https://i.pinimg.com/736x/9c/47/94/9c4794c8c796239b5ef830c66328ce6b.jpg" 
                 alt="Health Products" 
                 className="rounded-[2rem] shadow-2xl rotate-6 w-64 md:w-96 border-8 border-white/10 backdrop-blur-sm"
               />
               
-              {/* Floating Mini-Card */}
+           
               <div className="absolute -bottom-6 -right-6 bg-white p-4 rounded-2xl shadow-2xl hidden lg:block animate-bounce-slow">
                 <div className="flex items-center gap-3">
                   <div className="bg-emerald-100 p-2 rounded-lg text-emerald-600">

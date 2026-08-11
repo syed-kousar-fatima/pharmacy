@@ -60,7 +60,7 @@ const Categories = ({ setSelectedCategory }) => {
           </p>
         </div>
 
-        {/* Grid layout: 1 col on mobile, 2 on tablet, 3 on laptop/desktop */}
+       
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
           {categories.map((cat, idx) => (
             <div 
@@ -68,7 +68,7 @@ const Categories = ({ setSelectedCategory }) => {
               onClick={() => setSelectedCategory(cat.name)}
               className="group relative bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-gray-100 cursor-pointer transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 overflow-hidden"
             >
-              {/* Animated Background Blob */}
+           
               <div className={`absolute -right-8 -bottom-8 w-32 h-32 rounded-full opacity-10 transition-transform duration-700 group-hover:scale-[3] ${cat.color}`}></div>
               
               <div className="relative z-10 flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left space-y-4 sm:space-y-0 sm:space-x-6">

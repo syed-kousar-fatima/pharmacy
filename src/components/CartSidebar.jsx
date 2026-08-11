@@ -1,7 +1,7 @@
 import React from 'react';
 import { HiX, HiMinus, HiPlus, HiOutlineTrash, HiOutlineShoppingCart, HiArrowRight } from 'react-icons/hi';
 
-const EXCHANGE_RATE = 84; // 1 USD = 84 INR
+const EXCHANGE_RATE = 84; 
 
 const formatINR = (amount) => {
   return new Intl.NumberFormat('en-IN', {
@@ -16,7 +16,7 @@ const CartSidebar = ({ cart, closeCart, removeFromCart, updateQuantity, total })
 
   return (
     <div className="flex flex-col h-full bg-white shadow-2xl animate-slide-left">
-      {/* Header */}
+   
       <div className="p-6 md:p-8 border-b bg-emerald-600 text-white flex justify-between items-center">
         <div>
           <h2 className="text-xl md:text-2xl font-black flex items-center gap-2">
@@ -34,7 +34,6 @@ const CartSidebar = ({ cart, closeCart, removeFromCart, updateQuantity, total })
         </button>
       </div>
 
-      {/* Cart Items List */}
       <div className="flex-1 overflow-y-auto p-4 md:p-8 space-y-6 custom-scrollbar">
         {cart.length === 0 ? (
           <div className="h-full flex flex-col items-center justify-center text-center opacity-60">
@@ -99,7 +98,6 @@ const CartSidebar = ({ cart, closeCart, removeFromCart, updateQuantity, total })
         )}
       </div>
 
-      {/* Footer / Summary */}
       <div className="p-6 md:p-8 border-t bg-gray-50 space-y-6">
         <div className="space-y-2">
           <div className="flex justify-between text-sm font-bold text-gray-400 uppercase tracking-widest">

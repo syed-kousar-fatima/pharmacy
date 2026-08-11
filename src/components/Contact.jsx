@@ -40,7 +40,7 @@ const Contact = () => {
     e.preventDefault();
     if (validate()) {
       setIsSubmitting(true);
-      // Simulate API Call
+    
       setTimeout(() => {
         alert('Message sent successfully! Our team will contact you shortly.');
         setFormData({ name: '', email: '', phone: '', message: '' });
@@ -52,7 +52,7 @@ const Contact = () => {
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData({ ...formData, [name]: value });
-    // Clear error when user starts typing
+    
     if (errors[name]) {
       setErrors({ ...errors, [name]: '' });
     }
@@ -61,7 +61,7 @@ const Contact = () => {
   return (
     <section id="contact" className="py-20 bg-gray-50 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        {/* Section Header */}
+      
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-4">
             Get In <span className="text-emerald-600">Touch</span>
@@ -72,7 +72,7 @@ const Contact = () => {
         </div>
 
         <div className="max-w-5xl mx-auto bg-white rounded-[2.5rem] shadow-2xl shadow-emerald-100/50 overflow-hidden flex flex-col md:flex-row animate-slide-up">
-          {/* Contact Info Side */}
+        
           <div className="md:w-1/3 bg-emerald-600 p-10 text-white flex flex-col justify-between relative">
             <div className="z-10">
               <h3 className="text-2xl font-bold mb-8">Contact Information</h3>
@@ -92,15 +92,15 @@ const Contact = () => {
               </div>
             </div>
             
-            {/* Decorative circles */}
+          
             <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-emerald-500 rounded-full opacity-50"></div>
           </div>
 
-          {/* Form Side */}
+       
           <div className="md:w-2/3 p-8 md:p-14">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {/* Name Field */}
+              
                 <div className="relative">
                   <label className="text-sm font-bold text-gray-700 mb-2 block">Full Name</label>
                   <div className="relative">
@@ -108,7 +108,7 @@ const Contact = () => {
                       name="name"
                       type="text"
                       className={`w-full pl-12 pr-4 py-4 bg-gray-50 border-2 rounded-2xl outline-none transition-all ${errors.name ? 'border-red-400' : 'border-transparent focus:border-emerald-500 focus:bg-white'}`}
-                      placeholder="John Doe"
+                      placeholder="Enter Your Name"
                       value={formData.name}
                       onChange={handleChange}
                     />
@@ -117,7 +117,7 @@ const Contact = () => {
                   {errors.name && <p className="text-red-500 text-xs mt-1 font-bold">{errors.name}</p>}
                 </div>
 
-                {/* Email Field */}
+            
                 <div className="relative">
                   <label className="text-sm font-bold text-gray-700 mb-2 block">Email Address</label>
                   <div className="relative">
@@ -125,7 +125,7 @@ const Contact = () => {
                       name="email"
                       type="email"
                       className={`w-full pl-12 pr-4 py-4 bg-gray-50 border-2 rounded-2xl outline-none transition-all ${errors.email ? 'border-red-400' : 'border-transparent focus:border-emerald-500 focus:bg-white'}`}
-                      placeholder="john@example.com"
+                      placeholder="pharmacare@gmail.com"
                       value={formData.email}
                       onChange={handleChange}
                     />
@@ -135,7 +135,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Phone Field */}
+            
               <div className="relative">
                 <label className="text-sm font-bold text-gray-700 mb-2 block">Phone Number</label>
                 <div className="relative">
@@ -152,7 +152,7 @@ const Contact = () => {
                 {errors.phone && <p className="text-red-500 text-xs mt-1 font-bold">{errors.phone}</p>}
               </div>
 
-              {/* Message Field */}
+            
               <div className="relative">
                 <label className="text-sm font-bold text-gray-700 mb-2 block">Your Message</label>
                 <div className="relative">
@@ -169,7 +169,7 @@ const Contact = () => {
                 {errors.message && <p className="text-red-500 text-xs mt-1 font-bold">{errors.message}</p>}
               </div>
 
-              {/* Submit Button */}
+            
               <button 
                 type="submit" 
                 disabled={isSubmitting}

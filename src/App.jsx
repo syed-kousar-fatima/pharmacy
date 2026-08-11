@@ -8,18 +8,18 @@ import WhyChooseUs from './components/WhyChooseUs.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import CartSidebar from './components/CartSidebar.jsx';
-import AuthPage from './components/AuthPage.jsx'; // Import AuthPage
+import AuthPage from './components/AuthPage.jsx'; 
 
 const App = () => {
-  // --- State Management ---
+  
   const [cart, setCart] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
-  const [isAuthOpen, setIsAuthOpen] = useState(false); // Auth Modal State
+  const [isAuthOpen, setIsAuthOpen] = useState(false); 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [sortBy, setSortBy] = useState('default');
 
-  // --- Cart Functionality ---
+ 
   const addToCart = (product) => {
     setCart((prev) => {
       const existing = prev.find((item) => item.id === product.id);
@@ -80,13 +80,12 @@ const App = () => {
 
       <Footer />
       
-      {/* Auth Modal */}
+    
       <AuthPage 
         isOpen={isAuthOpen} 
         onClose={() => setIsAuthOpen(false)} 
       />
 
-      {/* Cart Sidebar Overlay */}
       <div 
         className={`fixed inset-0 z-[100] transition-all duration-500 ${
           isCartOpen ? 'visible opacity-100' : 'invisible opacity-0'

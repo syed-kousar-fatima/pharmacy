@@ -9,18 +9,20 @@ const Footer = () => {
 
   return (
     <footer className="bg-[#111827] text-gray-400 pt-20 pb-10 relative overflow-hidden">
-      {/* Decorative Background Element */}
+    
       <div className="absolute top-0 right-0 w-96 h-96 bg-emerald-600/5 rounded-full blur-3xl -mr-48 -mt-48"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           
-          {/* Brand Section */}
           <div className="space-y-6 animate-fade-in">
-            <div className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-emerald-900/20">
-                P
-              </div>
+            <div className="flex items-center space-x-0 cursor-pointer group">
+             
+              <img 
+                src="/logo.png" 
+                alt="PharmaCare Logo" 
+                className="w-10 h-10 object-contain group-hover:scale-110 transition-transform duration-300" 
+              />
               <h3 className="text-2xl font-black text-white tracking-tight">PharmaCare</h3>
             </div>
             <p className="text-sm leading-relaxed max-w-xs">
@@ -39,7 +41,7 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
+          
           <div className="animate-fade-in" style={{ animationDelay: '100ms' }}>
             <h4 className="text-white font-bold text-lg mb-8 relative inline-block">
               Quick Links
@@ -57,7 +59,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Categories */}
+          
           <div className="animate-fade-in" style={{ animationDelay: '200ms' }}>
             <h4 className="text-white font-bold text-lg mb-8 relative inline-block">
               Categories
@@ -74,7 +76,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Info */}
+         
           <div className="animate-fade-in" style={{ animationDelay: '300ms' }}>
             <h4 className="text-white font-bold text-lg mb-8 relative inline-block">
               Contact Us
@@ -97,7 +99,7 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom Bar */}
+      
         <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs font-medium">
             © 2026 <span className="text-emerald-500">PharmaCare</span>. All rights reserved.
@@ -108,7 +110,7 @@ const Footer = () => {
             <a href="#" className="hover:text-emerald-500 transition-colors">Sitemap</a>
           </div>
           
-          {/* Scroll to top button */}
+         
           <button 
             onClick={scrollToTop}
             className="p-3 bg-gray-800 hover:bg-emerald-600 text-white rounded-xl transition-all duration-300 group shadow-lg"

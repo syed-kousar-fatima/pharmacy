@@ -48,16 +48,16 @@ const AuthPage = ({ isOpen, onClose }) => {
 
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
-      {/* Backdrop */}
+     
       <div 
         className="absolute inset-0 bg-emerald-950/40 backdrop-blur-sm animate-fade-in"
         onClick={onClose}
       ></div>
 
-      {/* Compact Modal Container */}
+  
       <div className="relative w-full max-w-[380px] bg-white rounded-[2rem] shadow-2xl overflow-hidden animate-slide-up">
         
-        {/* Top Actions */}
+      
         <div className="flex justify-between items-center px-6 pt-6">
           <button 
             onClick={onClose}
@@ -74,7 +74,7 @@ const AuthPage = ({ isOpen, onClose }) => {
         </div>
 
         <div className="px-6 pb-8 pt-4">
-          {/* Header */}
+      
           <div className="text-center mb-6">
             <h2 className="text-2xl font-black text-gray-900 leading-tight">
               {isLogin ? 'Welcome Back' : 'Join Us'}
@@ -85,7 +85,7 @@ const AuthPage = ({ isOpen, onClose }) => {
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-3.5">
-            {/* Full Name (Register Only) */}
+          
             {!isLogin && (
               <div>
                 <div className="relative">
@@ -103,7 +103,7 @@ const AuthPage = ({ isOpen, onClose }) => {
               </div>
             )}
 
-            {/* Email Field */}
+          
             <div>
               <div className="relative">
                 <input 
@@ -119,7 +119,7 @@ const AuthPage = ({ isOpen, onClose }) => {
               {errors.email && <p className="text-[10px] text-red-500 mt-1 ml-1 font-bold">{errors.email}</p>}
             </div>
 
-            {/* Phone Field (Register Only) */}
+          
             {!isLogin && (
               <div>
                 <div className="relative">
@@ -137,7 +137,7 @@ const AuthPage = ({ isOpen, onClose }) => {
               </div>
             )}
 
-            {/* Password Field */}
+   
             <div>
               <div className="relative">
                 <input 
@@ -153,7 +153,7 @@ const AuthPage = ({ isOpen, onClose }) => {
               {errors.password && <p className="text-[10px] text-red-500 mt-1 ml-1 font-bold">{errors.password}</p>}
             </div>
 
-            {/* Submit Button */}
+           
             <button 
               type="submit"
               className="w-full py-3.5 bg-emerald-600 text-white rounded-xl font-black text-sm shadow-lg shadow-emerald-100 hover:bg-emerald-700 hover:-translate-y-0.5 active:scale-95 transition-all mt-2"
@@ -162,7 +162,7 @@ const AuthPage = ({ isOpen, onClose }) => {
             </button>
           </form>
 
-          {/* Footer Toggle */}
+       
           <div className="mt-6 text-center">
             <p className="text-xs text-gray-500 font-medium">
               {isLogin ? "New here?" : "Joined before?"}{' '}

@@ -17,12 +17,17 @@ const Navbar = ({ cartCount, onCartClick, setSearchQuery, onAccountClick }) => {
     <nav className="fixed top-0 w-full bg-white shadow-md z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
-          {/* Logo */}
-          <div className="flex items-center">
-            <span className="text-2xl font-bold text-emerald-600 cursor-pointer">PharmaCare</span>
+         
+          <div className="flex items-center space-x-0 cursor-pointer group">
+            <img 
+              src="/logo.png" 
+              alt="PharmaCare Logo" 
+              className="w-8 h-8 md:w-10 md:h-10 object-contain group-hover:scale-110 transition-transform duration-300" 
+            />
+            <span className="text-2xl font-bold text-emerald-600">PharmaCare</span>
           </div>
 
-          {/* Desktop Links */}
+      
           <div className="hidden lg:flex space-x-6 items-center">
             {navLinks.map((link) => (
               <a 
@@ -35,7 +40,7 @@ const Navbar = ({ cartCount, onCartClick, setSearchQuery, onAccountClick }) => {
             ))}
           </div>
 
-          {/* Desktop Icons & Search */}
+       
           <div className="hidden md:flex items-center space-x-4">
             <div className="relative">
               <input 
@@ -68,7 +73,6 @@ const Navbar = ({ cartCount, onCartClick, setSearchQuery, onAccountClick }) => {
             </button>
           </div>
 
-          {/* Mobile Menu Button */}
           <div className="lg:hidden flex items-center space-x-3">
             <button onClick={onCartClick} className="relative p-2 text-gray-600">
               <HiOutlineShoppingCart size={26} />
@@ -88,7 +92,7 @@ const Navbar = ({ cartCount, onCartClick, setSearchQuery, onAccountClick }) => {
         </div>
       </div>
 
-      {/* Mobile Menu */}
+    
       <div className={`lg:hidden bg-white border-t transition-all duration-300 overflow-hidden ${isOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'}`}>
         <div className="px-4 pt-4 pb-8 space-y-2">
           <div className="relative mb-4">
